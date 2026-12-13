@@ -48,7 +48,7 @@ nav a:hover {
     padding:10px;
 }
 .hero {
-    background-image: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url("c:/Users/sree/Documents/html/vastra_vedhika/bg.jpeg");
+    background-image: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url("images/bg.jpeg");
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
