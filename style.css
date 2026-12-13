@@ -1,0 +1,178 @@
+body {
+    margin:0;
+    font-family:arial,sans-serif;
+    background-color:#faf6f1;
+    color:#29251f;
+}
+body > h1 {
+    text-align:center;
+    color:#8b3a50;
+    margin-top:20px;
+}
+body > p {
+    text-align:center;
+    font-size:18px;
+}
+h1,h2,h3 {
+    font-family:Georgia,serif;
+}
+section {
+    padding:50px;
+}
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background-color:white;
+}
+.logo {
+    font-size:25px;
+    font-weight:bold;
+    color:brown;
+}
+nav a {
+    text-decoration:none;
+    color:black;
+    margin:10px;
+    font-size:15px;
+}
+nav a:hover {
+    color:brown;
+}
+.cart {
+    font-size:18px;
+    font-weight:bold;
+    color:brown;
+    cursor:pointer;
+    padding:10px;
+}
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url("c:/Users/sree/Documents/html/vastra_vedhika/bg.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    width:100%;
+    min-height:600px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    box-sizing:border-box;
+}
+.hero-content {
+    max-width:750px;
+    color:white
+}
+.hero-content h1 {
+    font-size:52px;
+    font-weight:bold;
+    color:white;
+    margin-bottom:20px;
+}
+.hero-content p {
+    font-size:20px;
+    color:white;
+    line-height:1.6;
+}
+.hero-content .button {
+    display:inline-block;
+    background-color:brown;
+    color:white;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:20px;
+    font-weight:bold;
+
+}
+.hero-content .button:hover {
+    background-color:#8b3a50;
+}
+.hero h1 {
+    font-size:55px;
+    color:green;
+}
+.hero p {
+     font-size: 18px;
+     color:lightgreen;
+}
+.button {
+    display:inline-block;
+    background-color:brown;
+    color:white;
+    text-decoration:none;
+    padding:15px 25px;
+}
+.department-container {
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+.department {
+    background-color:white;
+    padding:30px;
+    width:250px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+.department a {
+    display:inline-block;
+    background-color:brown;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+}
+.product-container {
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;   
+}
+.product {
+    background-color:white;
+    width:220px;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+}
+.product img {
+    width:100%;
+    height:220px;
+    object-file:cover;
+}
+.product button {
+    background-color:brown;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
+@media (max-width:600px) {
+    header {
+        flex-direction:column;
+        gap:15px;
+    }
+    nav {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .department-container {
+        flex-direction:column;
+    }
+    .department {
+        width:100%;
+    }
+    .product-container {
+        justify-content:center;
+    }
+    .hero h1 {
+        font-size:35px;
+    }
+    section {
+        padding:25px;
+    }
+   
+}
