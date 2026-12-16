@@ -48,21 +48,24 @@ nav a:hover {
     padding:10px;
 }
 .hero {
-    background-image: linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url("images/bg.jpeg");
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
+    
+   position:relative;
+    height:600px;
+    overflow:hidden;
+}
+.bg-video {
+    position:absolute;
+    top:0;
+    left:0;
     width:100%;
-    min-height:600px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:40px 20px;
-    box-sizing:border-box;
+    height:100%;
+    object-fit:cover;
+    z-index:0;
 }
 .hero-content {
-    max-width:750px;
+    position:relative;
+    z-index:1;
+    text-align:center;
     color:white
 }
 .hero-content h1 {
